@@ -12,17 +12,29 @@ Welcome to my GitHub! I enjoy coding, solving problems, and building practical a
 - 🚀 Building projects and improving my programming skills.
 - 🎯 Preparing for software engineering internships and interviews.
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-**Languages:** C, C++, Python, JavaScript
+### Programming Languages
 
-**Frontend:** HTML, CSS, React.js
+\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp,python,js](https://skillicons.dev/icons?i=c,cpp,python,js)" /> \</p>
 
-**Backend:** Node.js, Express.js
+### Frontend Development
 
-**Database:** MongoDB
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
+\</p>
 
-**Tools:** Git, GitHub, VS Code
+### Backend & Database
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb](https://skillicons.dev/icons?i=nodejs,express,mongodb)" />
+\</p>
+
+### Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+\</p>
 
 ## 🚀 Featured Projects
 
