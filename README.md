@@ -55,3 +55,17 @@ An AI-powered learning platform with quizzes, roadmaps and doubt solving.
 ---
 
 *Thanks for visiting my profile! ⭐*
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=snehajaiswal0854-ux&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=snehajaiswal0854-ux&layout=compact&theme=tokyonight" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=snehajaiswal0854-ux&theme=tokyonight" />
+</p>
+
+---
