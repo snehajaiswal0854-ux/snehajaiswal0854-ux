@@ -16,25 +16,21 @@ Welcome to my GitHub! I enjoy coding, solving problems, and building practical a
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp,python,js](https://skillicons.dev/icons?i=c,cpp,python,js)" /> \</p>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js" />
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=html,css,react" />
 
 ### Backend & Database
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb](https://skillicons.dev/icons?i=nodejs,express,mongodb)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
 
 ### Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+
 
 ## 🚀 Featured Projects
 
