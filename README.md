@@ -1,57 +1,52 @@
-## Hi there 👋
+# Hi, I'm Sneha Jaiswal 👋
 
-<!--# Hi there! 👋 I'm Sneha Jaiswal
+### Aspiring Software Developer | B.Tech ECE @ IIIT Kalyani
 
-### Aspiring Software Developer | B.Tech Student at IIIT Kalyani
+Welcome to my GitHub! I enjoy coding, solving problems, and building practical applications.
 
-Welcome to my GitHub profile! I'm passionate about programming, problem-solving and building useful applications.
+## 👩‍💻 About Me
 
-### 👩‍💻 About Me
+- 🎓 B.Tech student at IIIT Kalyani.
+- 💻 Practicing Data Structures & Algorithms in C++.
+- 🌱 Exploring Full-Stack Web Development.
+- 🚀 Building projects and improving my programming skills.
+- 🎯 Preparing for software engineering internships and interviews.
 
-- 🎓 Pursuing B.Tech in Electronics and Communication Engineering at IIIT Kalyani.
-- 💻 Practicing Data Structures and Algorithms using C++.
-- 🌱 Learning Full-Stack Web Development.
-- 🚀 Building projects to strengthen my development skills.
-- 🎯 Preparing for software development internships and technical interviews.
+## 🛠️ Technical Skills
 
-### 🛠️ Languages and Technologies
+**Languages:** C, C++, Python, JavaScript
 
-- **Programming:** C, C++, Python
-- **Frontend:** HTML, CSS, JavaScript, React
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB
-- **Tools:** Git, GitHub, VS Code
+**Frontend:** HTML, CSS, React.js
 
-### 🚀 My Projects
+**Backend:** Node.js, Express.js
 
-**1. Gatherly – Event Management System**
+**Database:** MongoDB
 
-A web-based event management platform with event listings, booking functionality and dashboards.
+**Tools:** Git, GitHub, VS Code
 
-**2. AI-LearnMate**
+## 🚀 Featured Projects
 
-An AI-powered learning application with interactive learning features, quizzes and roadmaps.
+### 1. Gatherly – Event Management System
+A web application for event discovery, event management and bookings.
 
-**3. Personal Portfolio**
+### 2. AI-LearnMate
+An AI-powered learning platform with quizzes, roadmaps and doubt solving.
 
+### 3. Personal Portfolio
 A website showcasing my profile, skills and projects.
 
-### 📚 Currently Learning
+## 📚 Currently Learning
 
 - Data Structures and Algorithms
-- C++ Problem Solving
+- Advanced C++
 - Full-Stack Development
-- Software Engineering Fundamentals
+- Problem Solving
 
-### 🔗 Connect With Me
+## 🤝 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/sneha-j-6964663a0/)
 - [GitHub](https://github.com/snehajaiswal0854-ux)
 
 ---
 
-⭐ Thanks for visiting my profile!
-**snehajaiswal0854-ux/snehajaiswal0854-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started
--->
+*Thanks for visiting my profile! ⭐*
