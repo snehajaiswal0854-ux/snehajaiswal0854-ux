@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172B4D,100:287C78&height=190&section=header&text=Sneha%20Jaiswal&fontSize=54&fontColor=E9EFF5&fontAlignY=42" width="100%" alt="Sneha Jaiswal" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172B4D,100:287C78&height=190&section=header" width="100%" alt="" />
 
 # Sneha Jaiswal
 
