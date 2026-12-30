@@ -10,8 +10,11 @@
 
 <br />
 
+## Connect With Me
+
 <a href="https://github.com/snehajaiswal0854-ux"><img src="https://img.shields.io/badge/GitHub-snehajaiswal0854--ux-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/sneha-j-6964663a0/"><img src="https://img.shields.io/badge/LinkedIn-Sneha%20Jaiswal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:snehajaiswal0854@gmail.com"><img src="https://img.shields.io/badge/Email-snehajaiswal0854%40gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
