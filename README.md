@@ -2,9 +2,16 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:3b82f6,100:06b6d4&height=200&section=header&text=Sneha%20Jaiswal&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ECE%20%40%20IIIT%20Kalyani%20%C2%B7%20Software%20Development%20%C2%B7%20UI%2FUX&descAlignY=58&descSize=17" width="100%" alt="Sneha Jaiswal banner" />
 
-# Hi, I'm Sneha Jaiswal 👋
+# Sneha Jaiswal
 
-*"Building meaningful digital experiences through code and creativity."*
+### Software Development | AI Enthusiast
+
+*"Passionate about software development, exploring artificial intelligence, and building meaningful digital experiences."*
+
+<br />
+
+<a href="https://github.com/snehajaiswal0854-ux"><img src="https://img.shields.io/badge/GitHub-snehajaiswal0854--ux-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/sneha-j-6964663a0/"><img src="https://img.shields.io/badge/LinkedIn-Sneha%20Jaiswal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 </div>
 
@@ -73,14 +80,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:06b6d4&height=2&width=1200" width="100%" alt="" />
 
-## Connect With Me
-
 <div align="center">
-
-<a href="https://github.com/snehajaiswal0854-ux"><img src="https://img.shields.io/badge/GitHub-snehajaiswal0854--ux-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/sneha-j-6964663a0/"><img src="https://img.shields.io/badge/LinkedIn-Sneha%20Jaiswal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-
-<br /><br />
 
 <sub>Thanks for stopping by. Explore my projects and feel free to reach out.</sub>
 
