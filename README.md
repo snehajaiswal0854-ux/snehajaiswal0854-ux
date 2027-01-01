@@ -69,18 +69,22 @@ A secure file-sharing application featuring file uploads, sharing links and file
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:172B4D,100:287C78&height=2&width=1200" width="100%" alt="" />
 ## GitHub Statistics
 
+## GitHub Statistics
+
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=snehajaiswal0854-ux&show_icons=true&hide_border=true&bg_color=E9EFF5&title_color=172B4D&icon_color=287C78&text_color=172B4D&include_all_commits=true&hide=contribs" height="170" alt="GitHub Statistics" />
+<img src="https://github-stats-extended.vercel.app/api?username=snehajaiswal0854-ux&show_icons=true&include_all_commits=true&hide=followers&rank_icon=github&bg_color=0D1117&title_color=E6EDF3&text_color=E6EDF3&icon_color=58A6FF&border_color=58A6FF&border_radius=10&disable_animations=true" width="400" alt="GitHub Statistics" />
+<img src="https://streak-stats.demolab.com?user=snehajaiswal0854-ux&background=0D1117&border=58A6FF&stroke=58A6FF&ring=A371F7&fire=A371F7&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=22D3EE&border_radius=10" width="425" alt="GitHub Streak Statistics" />
 
-<img src="https://streak-stats.demolab.com?user=snehajaiswal0854-ux&hide_border=true&background=E9EFF5&ring=287C78&fire=287C78&currStreakLabel=172B4D&sideLabels=172B4D&dates=172B4D" height="170" alt="GitHub Streak Statistics" />
+<br /><br />
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=snehajaiswal0854-ux&layout=compact&hide_border=true&bg_color=E9EFF5&title_color=172B4D&text_color=172B4D" height="170" alt="Most Used Languages" />
+<img src="https://www.gitskins.com/api/section/stack?username=snehajaiswal0854-ux&theme=github-dark&style=aura" width="860" alt="Language Stack" />
+
+<br /><br />
+
+<img src="https://www.gitskins.com/api/section/heatmap?username=snehajaiswal0854-ux&theme=github-dark&style=aura" width="860" alt="Contribution Activity" />
 
 </div>
-
-<div align="center">
-
 <sub>Thanks for stopping by. Explore my projects and feel free to reach out.</sub>
 
 </div>
