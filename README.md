@@ -67,6 +67,17 @@ A secure file-sharing application featuring file uploads, sharing links and file
 - Working on practical projects and open-source opportunities.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:172B4D,100:287C78&height=2&width=1200" width="100%" alt="" />
+## GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=snehajaiswal0854-ux&show_icons=true&hide_border=true&bg_color=E9EFF5&title_color=172B4D&icon_color=287C78&text_color=172B4D&include_all_commits=true&hide=contribs" height="170" alt="GitHub Statistics" />
+
+<img src="https://streak-stats.demolab.com?user=snehajaiswal0854-ux&hide_border=true&background=E9EFF5&ring=287C78&fire=287C78&currStreakLabel=172B4D&sideLabels=172B4D&dates=172B4D" height="170" alt="GitHub Streak Statistics" />
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=snehajaiswal0854-ux&layout=compact&hide_border=true&bg_color=E9EFF5&title_color=172B4D&text_color=172B4D" height="170" alt="Most Used Languages" />
+
+</div>
 
 <div align="center">
 
